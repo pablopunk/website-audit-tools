@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pablopunk/website-audit-tools",
+  "title": "Website Audit Tools",
+  "description": "Bulk URL status and redirect chains, domain availability (RDAP), tech stack detection and PageSpeed/Lighthouse audits, as MCP tools. Runs on Apify with your own Apify token.",
+  "repository": {
+    "url": "https://github.com/pablopunk/website-audit-tools",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=pablopunk/bulk-url-status-redirect-checker,pablopunk/bulk-domain-availability-rdap,pablopunk/bulk-tech-stack-detector,pablopunk/bulk-pagespeed-lighthouse",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Apify API token> (console.apify.com/settings/integrations). Runs are billed to your Apify account; the free plan covers small runs.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
